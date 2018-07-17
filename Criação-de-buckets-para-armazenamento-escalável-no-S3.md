@@ -1,7 +1,7 @@
 
 ## Parte 1: Criar um bucket no serviço S3
 
-Seguir os passos do seguinte tutorial [[1| https://aws.amazon.com/getting-started/tutorials/backup-files-to-amazon-s3]].
+Seguir os passos do seguinte tutorial [[[1]| https://aws.amazon.com/getting-started/tutorials/backup-files-to-amazon-s3]].
 
 
 ## Parte 2: Utilizar o serviço S3 via Python
