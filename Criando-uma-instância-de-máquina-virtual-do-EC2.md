@@ -8,7 +8,9 @@
 
 `
 sudo apt-get install apache2
+
 sudo su
+
 echo "Seu nome" > /var/www/html/index.html
 `
 
