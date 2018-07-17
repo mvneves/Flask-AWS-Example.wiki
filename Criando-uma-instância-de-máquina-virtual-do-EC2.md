@@ -1,16 +1,19 @@
 
-* Acessar a console do AWS (ver página com informações de acesso);
-* Escolher a região us-east-1 (N. Virginia);
-* Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
-* Escolher o sistema operacional Ubuntu Server 16.04 e tipo t2.micro (Free-tier eligible);
-* Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada;
+1. Acessar a console do AWS (ver página com informações de acesso);
+2. Escolher a região us-east-1 (N. Virginia);
+3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
+4. Escolher o sistema operacional Ubuntu Server 16.04 e tipo t2.micro (Free-tier eligible);
+5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada;
+6. Instalar um servidor Web:
 
-* Instalar um servidor web
-sudo apt-get install apache2; sudo su; echo "Seu nome" > /var/www/html/index.html
+`
+sudo apt-get install apache2
+sudo su
+echo "Seu nome" > /var/www/html/index.html
+`
 
-* Modificar o Security Groups da instância para permitir acesso via porta 80 (HTTP)
-
-* Testar o acesso a instância criada através do browser da máquina local
+7. Modificar o Security Groups da instância para permitir acesso via porta 80 (HTTP);
+8. Testar o acesso a instância criada através do browser da máquina local
 
 Parte 2: Iniciar um servidor usando Flask
 
