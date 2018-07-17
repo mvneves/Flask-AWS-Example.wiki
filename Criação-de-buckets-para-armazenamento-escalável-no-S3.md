@@ -1,8 +1,12 @@
 
 ## Parte 1: Criar um bucket no serviço S3
 
-Seguir os passos do seguinte tutorial [[[1]| https://aws.amazon.com/getting-started/tutorials/backup-files-to-amazon-s3]].
-
+1. Entrar na console do AWS;
+2. Entrar na opção S3 na lista de serviços;
+3. Criar um novo bucket no S3 com o seu nome;
+4. Faça o upload de um arquivo nesse backup (sugestão: utilize um arquivo de imagem qualquer);
+5. Configure esse arquivo para ser acessível publicamente;
+6. Obtenha a URL do arquivo e abra através do browser em uma nova aba.
 
 ## Parte 2: Utilizar o serviço S3 via Python
 
@@ -16,7 +20,3 @@ flask run --host=0.0.0.0
 ```
 
 Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1.
-
-Referências:
-
-[1]. https://aws.amazon.com/getting-started/tutorials/backup-files-to-amazon-s3
