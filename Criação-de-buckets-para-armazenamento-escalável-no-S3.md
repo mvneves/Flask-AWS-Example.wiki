@@ -23,7 +23,6 @@ flask run --host=0.0.0.0
 ```
 3. Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1;
 3.1. Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS.
-
 4. Testar o acesso ao serviço via browser do computador local.
 
 
