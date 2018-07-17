@@ -6,13 +6,11 @@
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada;
 6. Instalar um servidor Web:
 
-`
+```
 sudo apt-get install apache2
-
 sudo su
-
 echo "Seu nome" > /var/www/html/index.html
-`
+```
 
 7. Modificar o Security Groups da instância para permitir acesso via porta 80 (HTTP);
 8. Testar o acesso a instância criada através do browser da máquina local
