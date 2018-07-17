@@ -1,5 +1,5 @@
 
-## Parte 1: Criar um bucket no serviço S3
+## Parte 3: Criar um bucket no serviço S3
 
 1. Entrar na console do AWS;
 2. Entrar na opção S3 na lista de serviços;
@@ -8,8 +8,11 @@
 5. Configure esse arquivo para ser acessível publicamente;
 6. Obtenha a URL do arquivo e abra através do browser em uma nova aba.
 
-## Parte 2: Utilizar o serviço S3 via Python
+## Parte 4: Utilizar o serviço S3 via Python
 
+1. Conectar via SSH na instância do EC2 criada anteriormente.
+2. Clonar o seguinte repositório do GitHub, instalar as dependências e executar o serviço:
+ 
 ```
 pip install flask_wtf
 pip install boto
@@ -18,5 +21,9 @@ cd Flask-S3-Uploader
 export FLASK_APP=app.py
 flask run --host=0.0.0.0
 ```
+3. Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1;
+3.1. Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS.
 
-Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1.
+4. Testar o acesso ao serviço via browser do computador local.
+
+
