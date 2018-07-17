@@ -1,4 +1,6 @@
 
+## Parte 1: Criar uma nova instância
+
 1. Acessar a console do AWS;
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
@@ -17,44 +19,47 @@ echo "Seu nome" > /var/www/html/index.html
 7. Modificar o Security Groups da instância para permitir acesso via porta 80 (HTTP);
 8. Testar o acesso a instância criada através do browser da máquina local
 
-Parte 2: Iniciar um servidor usando Flask
+## Parte 2: Iniciar um servidor usando Flask
 
-Instalar Virtual Environment:
+1. Instalar Virtual Environment:
 
+```
 sudo apt-get update
-
 sudo apt-get install virtualenv python2.7 python-pip
+````
 
 Configurar o locale:
-
+```
 sudo locale-gen pt_BR.UTF-8
 export LC_ALL="en_US.UTF-8"
 export LC_CTYPE="en_US.UTF-8"
 sudo dpkg-reconfigure locales
-Criar um novo environment
+```
 
+Criar um novo environment e instalar dependências:
+```
 mkdir venv
-
 virtualenv venv
-
 source venv/bin/activate
-
 pip install Flask
+```
 
 Criar um arquivo hello.py com o seguinte conteúdo
 
-`from flask import Flask`
-`app = Flask(__name__)`
+```
+from flask import Flask
+app = Flask(__name__)
  
-`@app.route('/')`
-`def hello_world():`
-    `return 'Hello, World!'`
+@app.route('/')
+def hello_world():
+    return 'Hello, World!'
+```
 
 Executar o servidor criado:
 
+```
 export FLASK_APP=hello.py
-
 flask run --host=0.0.0.0
+```
 
-Testar o acesso ao serviço via browser do computador local
-
+Testar o acesso ao serviço via browser do computador local.
