@@ -28,7 +28,7 @@ sudo apt-get update
 sudo apt-get install virtualenv python2.7 python-pip
 ````
 
-Configurar o locale:
+2. Configurar o locale:
 ```
 sudo locale-gen pt_BR.UTF-8
 export LC_ALL="en_US.UTF-8"
@@ -36,7 +36,7 @@ export LC_CTYPE="en_US.UTF-8"
 sudo dpkg-reconfigure locales
 ```
 
-Criar um novo environment e instalar dependências:
+3. Criar um novo environment e instalar dependências:
 ```
 mkdir venv
 virtualenv venv
@@ -44,7 +44,7 @@ source venv/bin/activate
 pip install Flask
 ```
 
-Criar um arquivo hello.py com o seguinte conteúdo
+4. Criar um arquivo hello.py com o seguinte conteúdo
 
 ```
 from flask import Flask
@@ -55,11 +55,13 @@ def hello_world():
     return 'Hello, World!'
 ```
 
-Executar o servidor criado:
+5. Executar o servidor criado:
 
 ```
 export FLASK_APP=hello.py
 flask run --host=0.0.0.0
 ```
 
-Testar o acesso ao serviço via browser do computador local.
+6. Liberar a porta 5000 no Security Group da máquina virtual.
+
+7. Testar o acesso ao serviço via browser do computador local.
