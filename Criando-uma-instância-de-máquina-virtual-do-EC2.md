@@ -5,9 +5,7 @@
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
 4. Escolher o sistema operacional Ubuntu Server 16.04 e tipo t2.micro (Free-tier eligible);
-5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada;
-..1. Volta até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância);
-..2. Clicar no botão "Connect" e siga as instruções para conectar-se via SSH;  
+5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" e siga as instruções para conectar-se via SSH;  
 6. Instalar um servidor Web:
 
 ```
