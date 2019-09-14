@@ -48,9 +48,9 @@ def hello_world():
 
 ```
 export FLASK_APP=hello.py
-flask run --host=0.0.0.0 --port 80
+flask run --host=0.0.0.0 --port 8080
 ```
 
-6. Liberar a porta 80 no Security Group (firewall) da máquina virtual.
+6. Liberar a porta 8080 no Security Group (firewall) da máquina virtual.
 
 7. Testar o acesso ao serviço via browser do computador local.
