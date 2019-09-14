@@ -6,9 +6,10 @@
 3. Definir um nome para função
 4. Escolher o "role" existente chamado roleLambdaFunction
 5. Usar as seguintes opções:
-   Code entry type: upload .zip file
-   Runtime: Python 3.6
-   Handler: CreateThumbnail.handler
+
+   - Code entry type: upload .zip file
+   - Runtime: Python 3.6
+   - Handler: CreateThumbnail.handler
 
 6. Fazer upload do arquivo [CreateThumbnail.zip](https://drive.google.com/uc?id=1Gtzzy55ass4NXQq1E7Ezjwvi6kDIjLHA&export=download)
 
