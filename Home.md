@@ -1,5 +1,5 @@
 
-Bem vindos à wiki do Workshop sobre Amazon Web Services (AWS)!
+Bem vindos à wiki do hands-on Amazon Web Services (AWS)!
 
 
 ***
