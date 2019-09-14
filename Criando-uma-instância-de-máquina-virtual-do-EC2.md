@@ -5,17 +5,8 @@
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
 4. Escolher o sistema operacional Ubuntu Server 16.04 e tipo t2.micro (Free-tier eligible);
-5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" e siga as instruções para conectar-se via SSH;  
-6. Instalar um servidor Web:
-
-```
-sudo apt-get install apache2
-sudo su
-echo "Seu nome" > /var/www/html/index.html
-```
-
-7. Modificar o Security Groups da instância para permitir acesso via porta 80 (HTTP);
-8. Testar o acesso a instância criada através do browser da máquina local
+5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
+8. Testar o acesso a instância criada através via SSH.
 
 ## Parte 2: Iniciar um servidor usando Flask
 
@@ -57,9 +48,9 @@ def hello_world():
 
 ```
 export FLASK_APP=hello.py
-flask run --host=0.0.0.0
+flask run --host=0.0.0.0 --port 80
 ```
 
-6. Liberar a porta 5000 no Security Group da máquina virtual.
+6. Liberar a porta 80 no Security Group (firewall) da máquina virtual.
 
 7. Testar o acesso ao serviço via browser do computador local.
