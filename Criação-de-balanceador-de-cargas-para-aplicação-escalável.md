@@ -1,5 +1,5 @@
 
-## Passo 5:
+## Passo 6:
 
 1. Criar duas instâncias de máquina virtual (uma em cada zona de disponibilidade)
 2. Criar "Target Group" e adicionar as duas instâncias criadas;
