@@ -19,7 +19,7 @@ pip install boto
 git clone https://github.com/doobeh/Flask-S3-Uploader.git
 cd Flask-S3-Uploader
 export FLASK_APP=app.py
-flask run --host=0.0.0.0
+flask run --host=0.0.0.0 --port 8080
 ```
 3. Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1;
 Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS.
