@@ -1,7 +1,7 @@
 
 ## Parte 1: Criar uma nova instância
 
-1. Acessar a console do AWS;
+1. Acessar a [console do AWS](https://console.aws.amazon.com);
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
 4. Escolher o sistema operacional Ubuntu Server 16.04 e tipo t2.micro (Free-tier eligible);
