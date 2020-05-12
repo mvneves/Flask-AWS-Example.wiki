@@ -5,7 +5,7 @@ O Docker é uma aplicação que torna simples e fácil executar processos de apl
 
 Nessa tarefa você fará o passo a passo para começar a utilizar container com Docker.
 
-# Passo 1 — Instalando o Docker
+# Passo 1 - Instalando o Docker
 
 Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS.
 
@@ -17,3 +17,24 @@ Instalando o Docker:
 
 `sudo apt-get update`
 `sudo apt-get install docker.io`
+
+# Passo 2 - Executando o Comando Docker sem Sudo
+
+Por padrão, executar o comando docker requer privilégios de root - isto é, você tem de prefixar o comando com sudo. Ele também pode ser executado por um usuário no grupo docker, que é automaticamente criado durante a instalação do Docker. Se você tentar executar o comando docker sem prefixá-lo com sudo ou sem ser do grupo docker, você obterá uma saída semelhante a essa:
+
+Output
+docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.
+See 'docker run --help'.
+
+Se você quiser evitar digitar sudo sempre que você executar o comando docker, adicione o seu usuário ao grupo docker:
+
+`sudo usermod -aG docker $(whoami)`
+
+Você precisará deslogar e logar novamente com o mesmo usuário para habilitar essa alteração.
+
+Se você precisar adicionar um usuário com o qual você não está logado ao grupo docker, declare aquele usuário explicitamente usando:
+
+`sudo usermod -aG docker username`
+
+O restante desse artigo assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
+
