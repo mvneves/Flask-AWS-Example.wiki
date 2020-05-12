@@ -204,6 +204,8 @@ Agora você pode executar qualquer comando dentro do contêiner. Por exemplo, va
 apt-get update
 </pre>
 
-A seguir instale qualquer aplicação nele. Vamos instalar o servidor Web Apache, por exemplo.
+A seguir instale qualquer aplicação nele. Vamos instalar o interpretador do python, por exemplo.
 
-apt-get install -y apache2
+<pre>
+apt-get install python
+</pre>
