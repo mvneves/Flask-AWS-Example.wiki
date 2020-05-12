@@ -9,7 +9,7 @@ Nessa tarefa você fará o passo a passo para começar a utilizar container com 
 
 Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. Para mais informações, consulte o passo 1 da página [Criando uma instância de máquina virtual do EC2](https://github.com/mvneves/Flask-AWS-Example/wiki/Criando-uma-inst%C3%A2ncia-de-m%C3%A1quina-virtual-do-EC2#parte-1-criar-uma-nova-inst%C3%A2ncia).
 
-## Passo 1 - Instalar o Docker
+## Passo 1 - Instalando o Docker
 
 Apagando instalações antigas:
 
@@ -24,7 +24,7 @@ sudo apt-get update
 sudo apt-get install docker.io
 </pre>
 
-## Passo 2 - Executando o Comando Docker sem Sudo
+## Passo 2 - Executando o comando Docker sem sudo
 
 Por padrão, executar o comando docker requer privilégios de root - isto é, você tem de prefixar o comando com sudo. Se você quiser evitar a necessidade de digitar sudo sempre que você executar o comando docker, adicione o seu usuário ao grupo docker:
 
