@@ -180,3 +180,30 @@ ubuntu              latest              1d622ef86b13        2 weeks ago         
 hello-world         latest              bf756fb1ae65        4 months ago        13.3kB
 </pre>
 
+## Passo 5 — Executando um Contêiner Docker
+
+O contêiner hello-world que você executou previamente é um exemplo de contêiner que executa e sai, depois de emitir uma mensagem de teste. Os contêineres, contudo, podem ser muito mais úteis do que isso, e eles podem ser interativos. Afinal, eles são semelhantes às maquinas virtuais, apenas com recursos mais leves e amigáveis.
+
+Como um exemplo, vamos executar um contêiner utilizando a última imagem do Ubuntu. A combinação das opções -i e -t fornece a você acesso ao shell interativo dentro do contêiner:
+
+<pre>
+docker run -it ubuntu
+</pre>
+
+Seu prompt de comando deve mudar para refletir o fato de que você está agora trabalhando dentro do contêiner e deve assumir essa forma:
+
+</pre>
+root@900c4ceef905:/#
+</pre>
+
+Importante: Observe o id do contêiner no prompt de comando. Nesse exemplo, ele é 900c4ceef905.
+
+Agora você pode executar qualquer comando dentro do contêiner. Por exemplo, vamos atualizar o banco de dados de pacotes dentro do contêiner. Repare que você já está executando com usuário root:
+
+<pre>
+apt-get update
+</pre>
+
+A seguir instale qualquer aplicação nele. Vamos instalar o servidor Web Apache, por exemplo.
+
+apt-get install -y apache2
