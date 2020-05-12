@@ -114,6 +114,21 @@ docker info
 
 Os contêineres Docker são executados a partir de imagens Docker. Por padrão, ele puxa essas imagens do Docker Hub, um cadastro de imagens gerenciado pela empresa por trás do projeto Docker. Qualquer um pode construir e hospedar imagens Docker no Docker Hub, assim muitas aplicações e distribuições Linux que você vai precisar para rodar o Docker tem imagens que são mantidas no Docker hub.
 
+Para validar a instalação e verificar se você pode acessar e baixar imagens a partir do Docker hub, digite:
+
+<pre>
+docker run hello-world
+</pre>
+
+A saída, que deve incluir o que se segue, deve indicar que o Docker está executando corretamente:
+
+<pre>
+...
+Hello from Docker.
+This message shows that your installation appears to be working correctly.
+...
+</pre>
+
 Você pode criar a própria imagem ou procurar por imagens disponíveis no Docker Hub utilizando o comando docker com o subcomando search. Por exemplo, para procurar por uma imagem Ubuntu, digite:
 
 <pre>
@@ -139,19 +154,29 @@ admiringworm/ubuntu               Base ubuntu images based on the official u... 
 ...
 </pre>
 
-
 Na coluna OFICIAL, OK indica uma imagem construída e suportada pela empresa por trás do projeto. Uma vez que você tenha identificado a imagem que você gostaria de usar, você pode baixá-la para seu computador utilizando o subcomando pull, dessa forma:
 
+<pre>
 docker pull ubuntu
+</pre>
+
 Depois de uma imagem ter sido baixada, você pode então executar um contêiner usando a imagem com o subcomando run. Se uma imagem não tiver sido baixada quando o docker é executado com o subcomando run, o cliente Docker irá primeiro baixar a imagem, depois executar um contêiner utilizando-a:
 
+<pre>
 docker run ubuntu
+</pre>
+
 Para ver as imagens que foram baixadas em seu computador, digite:
 
+<pre>
 docker images
+</pre>
+
 A saída deve se parecer com algo assim:
 
-Output
+<pre>
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
-ubuntu              latest              c5f1cf30c96b        7 days ago          120.8 MB
-hello-world         latest              94df4f0ce8a4        2 weeks ago         967 B
+ubuntu              latest              1d622ef86b13        2 weeks ago         73.9MB
+hello-world         latest              bf756fb1ae65        4 months ago        13.3kB
+</pre>
+
