@@ -110,7 +110,7 @@ Para ver informações globais de sistema sobre o Docker, utilize:
 docker info
 </pre>
 
-## Passo 4 — Trabalhando com imagens do docker
+## Passo 4 - Trabalhando com imagens do docker
 
 Os contêineres Docker são executados a partir de imagens Docker. Por padrão, ele puxa essas imagens do Docker Hub, um cadastro de imagens gerenciado pela empresa por trás do projeto Docker. Qualquer um pode construir e hospedar imagens Docker no Docker Hub, assim muitas aplicações e distribuições Linux que você vai precisar para rodar o Docker tem imagens que são mantidas no Docker hub.
 
