@@ -28,7 +28,9 @@ sudo apt-get install docker.io
 
 Por padrão, executar o comando docker requer privilégios de root - isto é, você tem de prefixar o comando com sudo. Se você quiser evitar a necessidade de digitar sudo sempre que você executar o comando docker, adicione o seu usuário ao grupo docker:
 
-`sudo usermod -aG docker $(whoami)`
+<pre>
+sudo usermod -aG docker $(whoami)
+</pre>
 
 Você precisará deslogar e logar novamente com o mesmo usuário para habilitar essa alteração.
 
