@@ -180,7 +180,7 @@ ubuntu              latest              1d622ef86b13        2 weeks ago         
 hello-world         latest              bf756fb1ae65        4 months ago        13.3kB
 </pre>
 
-## Passo 5 — Executando um Contêiner Docker
+## Passo 5 — Executando um contêiner Docker
 
 O contêiner hello-world que você executou previamente é um exemplo de contêiner que executa e sai, depois de emitir uma mensagem de teste. Os contêineres, contudo, podem ser muito mais úteis do que isso, e eles podem ser interativos. Afinal, eles são semelhantes às maquinas virtuais, apenas com recursos mais leves e amigáveis.
 
