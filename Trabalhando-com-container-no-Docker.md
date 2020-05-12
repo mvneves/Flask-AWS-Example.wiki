@@ -123,32 +123,20 @@ docker search ubuntu
 O script vai rastrear o Docker Hub e retornar uma listagem de todas as imagens cujo nome corresponde à string de pesquisa. Nesse caso, a saída será semelhante à seguinte:
 
 <pre>
-NAME                                                      DESCRIPTION                                     STARS               OFFICIAL            AUTOMATED
-ubuntu                                                    Ubuntu is a Debian-based Linux operating sys…   10877               [OK]                
-dorowu/ubuntu-desktop-lxde-vnc                            Docker image to provide HTML5 VNC interface …   422                                     [OK]
-rastasheep/ubuntu-sshd                                    Dockerized SSH service, built on top of offi…   244                                     [OK]
-consol/ubuntu-xfce-vnc                                    Ubuntu container with "headless" VNC session…   217                                     [OK]
-ubuntu-upstart                                            Upstart is an event-based replacement for th…   108                 [OK]                
-ansible/ubuntu14.04-ansible                               Ubuntu 14.04 LTS with ansible                   98                                      [OK]
-neurodebian                                               NeuroDebian provides neuroscience research s…   68                  [OK]                
-1and1internet/ubuntu-16-nginx-php-phpmyadmin-mysql-5      ubuntu-16-nginx-php-phpmyadmin-mysql-5          50                                      [OK]
-ubuntu-debootstrap                                        debootstrap --variant=minbase --components=m…   44                  [OK]                
-nuagebec/ubuntu                                           Simple always updated Ubuntu docker images w…   24                                      [OK]
-i386/ubuntu                                               Ubuntu is a Debian-based Linux operating sys…   20                                      
-1and1internet/ubuntu-16-apache-php-5.6                    ubuntu-16-apache-php-5.6                        14                                      [OK]
-1and1internet/ubuntu-16-apache-php-7.0                    ubuntu-16-apache-php-7.0                        13                                      [OK]
-eclipse/ubuntu_jdk8                                       Ubuntu, JDK8, Maven 3, git, curl, nmap, mc, …   12                                      [OK]
-1and1internet/ubuntu-16-nginx-php-phpmyadmin-mariadb-10   ubuntu-16-nginx-php-phpmyadmin-mariadb-10       11                                      [OK]
-1and1internet/ubuntu-16-nginx-php-5.6-wordpress-4         ubuntu-16-nginx-php-5.6-wordpress-4             7                                       [OK]
-1and1internet/ubuntu-16-apache-php-7.1                    ubuntu-16-apache-php-7.1                        6                                       [OK]
-darksheer/ubuntu                                          Base Ubuntu Image -- Updated hourly             5                                       [OK]
-1and1internet/ubuntu-16-nginx-php-7.0                     ubuntu-16-nginx-php-7.0                         4                                       [OK]
-pivotaldata/ubuntu                                        A quick freshening-up of the base Ubuntu doc…   4                                       
-pivotaldata/ubuntu16.04-build                             Ubuntu 16.04 image for GPDB compilation         2                                       
-smartentry/ubuntu                                         ubuntu with smartentry                          1                                       [OK]
-1and1internet/ubuntu-16-php-7.1                           ubuntu-16-php-7.1                               1                                       [OK]
-pivotaldata/ubuntu-gpdb-dev                               Ubuntu images for GPDB development              1                                       
-1and1internet/ubuntu-16-sshd                              ubuntu-16-sshd                                  1                                       [OK]
+NAME                              DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
+ubuntu                            Ubuntu is a Debian-based Linux operating s...   3808      [OK]       
+ubuntu-upstart                    Upstart is an event-based replacement for ...   61        [OK]       
+torusware/speedus-ubuntu          Always updated official Ubuntu docker imag...   25                   [OK]
+rastasheep/ubuntu-sshd            Dockerized SSH service, built on top of of...   24                   [OK]
+ubuntu-debootstrap                debootstrap --variant=minbase --components...   23        [OK]       
+nickistre/ubuntu-lamp             LAMP server on Ubuntu                           6                    [OK]
+nickistre/ubuntu-lamp-wordpress   LAMP on Ubuntu with wp-cli installed            5                    [OK]
+nuagebec/ubuntu                   Simple always updated Ubuntu docker images...   4                    [OK]
+nimmis/ubuntu                     This is a docker images different LTS vers...   4                    [OK]
+maxexcloo/ubuntu                  Docker base image built on Ubuntu with Sup...   2                    [OK]
+admiringworm/ubuntu               Base ubuntu images based on the official u...   1                    [OK]
+
+...
 </pre>
 
 
