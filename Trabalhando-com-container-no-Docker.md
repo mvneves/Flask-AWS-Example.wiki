@@ -345,3 +345,6 @@ Após carregar uma imagem para um registro, ela deve ser listada no painel de su
 
 * https://hub.docker.com/r/mvneves
 
+## Referências
+
+* https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-16-04-pt
