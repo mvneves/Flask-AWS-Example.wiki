@@ -209,3 +209,69 @@ A seguir instale qualquer aplicação nele. Vamos instalar o interpretador do py
 <pre>
 apt-get install python
 </pre>
+
+## Passo 6 - Salvando alterações em um contêiner para uma imagem Docker
+
+Quando você inicia uma imagem Docker, você pode criar, modificar, e deletar arquivos da mesma forma que você faz em uma máquina virtual. As alterações que você realiza somente serão aplicadas àquele contêiner. Você pode iniciá-lo e pará-lo, mas uma vez que você o destrói com o comando docker rm, as alterações serão perdidas para sempre.
+
+Essa seção mostra como salvar o estado de um contêiner como uma nova imagem Docker.
+
+Após a instalação do python dentro do contêiner Ubuntu, você tem agora um contêiner executando uma imagem, mas o contêiner é diferente da imagem que você utilizou para criá-lo.
+
+Para salvar o estado do contêiner como uma nova imagem, primeiro saia dele:
+
+<pre>
+exit
+</pre>
+
+Depois, commite as alterações para uma nova instância de imagem Docker utilizando o seguinte comando. O ID do contêiner é o que você anotou anteriormente no roteiro quando você iniciou a sessão interativa de docker.
+
+docker commit -m "O que você fez na imagem" -a "Nome do Autor" id-do-contêiner nome_da_nova_imagem
+
+Por exemplo:
+
+<pre>
+docker commit -m "instalado python" -a "Marcelo Neves" 900c4ceef905 ubuntu-python
+</pre>
+
+Nota: Quando você faz commit de uma imagem, a nova imagem é salva localmente, isto é, no seu computador. Posteriormente nesse roteiro, você irá aprender como carregar uma imagem para um repositprio remoto como o Docker Hub, de forma que ela possa ser acessada e utilizada por você e por outras pessoas.
+
+Após a conclusão dessa operação, a listagem de imagens Docker no seu computador agora deve mostrar a nova imagem, bem como a antiga de onde ela se derivou:
+
+<pre>
+docker images
+</pre>
+
+A saída deve ser semelhante a essa:
+
+<pre>
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+ubuntu-python       latest              900c4ceef905        5 seconds ago       127.8 MB
+ubuntu              latest              1d622ef86b13        2 weeks ago         73.9MB
+hello-world         latest              bf756fb1ae65        4 months ago        13.3kB
+</pre>
+
+No exemplo acima, ubuntu-python é a nova imagem, que foi derivada da imagem ubuntu existente no Docker Hub. A diferença no tamanho reflete as alterações que foram realizadas. E nesse exemplo, a alteração foi que o python foi instalado. Assim, da próxima vez que você precisar executar um contêiner utilizando Ubuntu com python pré-instalado, você pode simplesmente utilizar a nova imagem. 
+
+## Passo 7 - Listando e gerenciando contêineres Docker
+
+Após a utilização do Docker por um tempo, você terá muitos contêineres ativos (executando) e inativos em seu computador. Para visualizar os ativos, utilize:
+
+<pre>
+docker ps
+</pre>
+
+Você verá uma saída semelhante à seguinte:
+
+Output
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+f7c79cc556dd        ubuntu              "/bin/bash"         3 hours ago         Up 3 hours                              silly_spence
+Para ver todos os contêineres - ativos e inativos, passe ao comando a chave -a:
+
+docker ps -a
+Para ver o último contêiner que você criou, passe ao comando a chave -l:
+
+docker ps -l
+A paralisação de um contêiner executando ou ativo é tão simples como digitar:
+
+docker stop id-do-contêiner
