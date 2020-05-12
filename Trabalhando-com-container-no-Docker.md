@@ -5,9 +5,13 @@ O Docker é uma aplicação que torna simples e fácil executar processos de apl
 
 Nessa tarefa você fará o passo a passo para começar a utilizar container com Docker.
 
+# Passo 0 - Iniciar uma máquina virtual na AWS
+
+Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. Para mais informações, consulte a pagina [Criando uma instância de máquina virtual do EC2](https://github.com/mvneves/Flask-AWS-Example/wiki/Criando-uma-inst%C3%A2ncia-de-m%C3%A1quina-virtual-do-EC2).
+
 # Passo 1 - Instalando o Docker
 
-Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS.
+
 
 Apagando instalações antigas:
 
