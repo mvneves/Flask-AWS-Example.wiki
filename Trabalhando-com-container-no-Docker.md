@@ -297,3 +297,45 @@ Para acessar o terminal de um contêiner, utilize o seguinte comando:
 <pre>
 docker exec -it id-do-contêiner bash
 </pre>
+
+## Passo 8 - Carregando imagens Docker para um repositório remoto
+
+O próximo passo lógico depois da criação de uma nova imagem a partir de uma imagem existente é compartilhá-la com alguns de seus colegas, com o mundo inteiro no Docker Hub, ou com outro registro Docker que você tenha acesso. Para carregar uma imagem para o Docker Hub ou qualquer outro registro Docker, você deve possuir uma conta lá.
+
+Para criar uma conta no Docker Hub, registre-se no Docker Hub. Posteriormente, para carregar a sua imagem, primeiro faça o login no Docker Hub. Você será solicitado a se autenticar:
+
+<pre>
+docker login -u username-do-registro-docker
+</pre>
+
+Se você especificou sua senha corretamente, a autenticação será realizada com sucesso com uma saída similar a seguir.
+
+<pre>
+$ docker login -u mvneves
+Password: 
+WARNING! Your password will be stored unencrypted in /home/ubuntu/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+Login Succeeded
+</pre>
+
+Então, você poderá carregar sua própria imagem para o repositório remoto utilizando:
+
+<pre>
+docker push username-do-registro-docker/nome-da-imagem-docker
+</pre>
+
+Levará algum tempo para completar, e quando estiver completo, a saída será semelhante à seguinte:
+
+Output
+The push refers to a repository [docker.io/finid/ubuntu-nodejs]
+e3fbbfb44187: Pushed
+5f70bf18a086: Pushed
+a3b5c80a4eba: Pushed
+7f18b442972b: Pushed
+3ce512daaf78: Pushed
+7aae4540b42d: Pushed
+
+...
+Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta, como aquele mostrado na imagem abaixo:
