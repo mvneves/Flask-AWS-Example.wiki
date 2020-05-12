@@ -40,7 +40,7 @@ $ groups
 ubuntu adm dialout cdrom floppy sudo audio dip video plugdev lxd netdev docker
 </pre>
 
-Repare o usuário agora faz parte do grupo `115(docker)`. O restante desse roteiro assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
+Repare o usuário agora faz parte do grupo `docker`. O restante desse roteiro assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
 
 ## Passo 3 - Utilizando o comando docker
 
