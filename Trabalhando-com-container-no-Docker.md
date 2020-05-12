@@ -7,9 +7,9 @@ Nessa tarefa você fará o passo a passo para começar a utilizar container com 
 
 ## Passo 0 - Iniciar uma máquina virtual na AWS
 
-Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. Para mais informações, consulte a pagina [Criando uma instância de máquina virtual do EC2](https://github.com/mvneves/Flask-AWS-Example/wiki/Criando-uma-inst%C3%A2ncia-de-m%C3%A1quina-virtual-do-EC2).
+Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. Para mais informações, consulte o passo 1 da página [Criando uma instância de máquina virtual do EC2](https://github.com/mvneves/Flask-AWS-Example/wiki/Criando-uma-inst%C3%A2ncia-de-m%C3%A1quina-virtual-do-EC2#parte-1-criar-uma-nova-inst%C3%A2ncia).
 
-## Passo 1 - Instalando o Docker
+## Passo 1 - Instalar o Docker
 
 Apagando instalações antigas:
 
@@ -22,21 +22,10 @@ Instalando o Docker:
 
 ## Passo 2 - Executando o Comando Docker sem Sudo
 
-Por padrão, executar o comando docker requer privilégios de root - isto é, você tem de prefixar o comando com sudo. Ele também pode ser executado por um usuário no grupo docker, que é automaticamente criado durante a instalação do Docker. Se você tentar executar o comando docker sem prefixá-lo com sudo ou sem ser do grupo docker, você obterá uma saída semelhante a essa:
-
-Output
-docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.
-See 'docker run --help'.
-
-Se você quiser evitar digitar sudo sempre que você executar o comando docker, adicione o seu usuário ao grupo docker:
+Por padrão, executar o comando docker requer privilégios de root - isto é, você tem de prefixar o comando com sudo. Se você quiser evitar a necessidade de digitar sudo sempre que você executar o comando docker, adicione o seu usuário ao grupo docker:
 
 `sudo usermod -aG docker $(whoami)`
 
 Você precisará deslogar e logar novamente com o mesmo usuário para habilitar essa alteração.
 
-Se você precisar adicionar um usuário com o qual você não está logado ao grupo docker, declare aquele usuário explicitamente usando:
-
-`sudo usermod -aG docker username`
-
-O restante desse artigo assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
-
+O restante desse roteiro assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
