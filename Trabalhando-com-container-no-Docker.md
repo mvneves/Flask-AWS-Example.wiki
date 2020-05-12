@@ -323,19 +323,25 @@ Login Succeeded
 Então, você poderá carregar sua própria imagem para o repositório remoto utilizando:
 
 <pre>
+docker tag id-da-imagem-local username-do-registro-docker/nome-da-imagem-docker
 docker push username-do-registro-docker/nome-da-imagem-docker
 </pre>
 
 Levará algum tempo para completar, e quando estiver completo, a saída será semelhante à seguinte:
 
-Output
-The push refers to a repository [docker.io/finid/ubuntu-nodejs]
-e3fbbfb44187: Pushed
-5f70bf18a086: Pushed
-a3b5c80a4eba: Pushed
-7f18b442972b: Pushed
-3ce512daaf78: Pushed
-7aae4540b42d: Pushed
+<pre>
+$ docker tag 900c4ceef905 mvneves/ubuntu-python
+$ docker push mvneves/ubuntu-python
+The push refers to repository [docker.io/mvneves/ubuntu-python]
+21f199382924: Pushed 
+8891751e0a17: Mounted from library/ubuntu 
+2a19bd70fcd4: Mounted from library/ubuntu 
+9e53fd489559: Mounted from library/ubuntu 
+7789f1a3d4e9: Mounted from library/ubuntu 
+latest: digest: sha256:b1d649932e60dd368e77a201d8b281b7a0a468ab814aff96d0ccdabee0954e39 size: 1364
+</pre>
 
-...
-Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta, como aquele mostrado na imagem abaixo:
+Após carregar uma imagem para um registro, ela deve ser listada no painel de sua conta, como no exemplo abaixo:
+
+* https://hub.docker.com/r/mvneves
+
