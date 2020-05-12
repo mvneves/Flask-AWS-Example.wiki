@@ -34,10 +34,10 @@ sudo usermod -aG docker $(whoami)
 
 Você precisará deslogar e logar novamente com o mesmo usuário para habilitar essa alteração.
 
-Utilzie o comando `id` para verificar se o procedimento funcionou, por exemplo:
+Utilzie o comando `groups` para verificar se o procedimento funcionou, por exemplo:
 <pre>
-$ id
-uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),108(lxd),114(netdev),115(docker)
+$ groups
+ubuntu adm dialout cdrom floppy sudo audio dip video plugdev lxd netdev docker
 </pre>
 
 Repare o usuário agora faz parte do grupo `115(docker)`. O restante desse roteiro assume que você está executando o comando docker como um usuário do grupo docker. Se você escolher não fazer dessa forma, por favor prefixe os comandos com sudo.
