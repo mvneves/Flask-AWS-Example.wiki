@@ -263,15 +263,25 @@ docker ps
 
 Você verá uma saída semelhante à seguinte:
 
-Output
+<pre>
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 f7c79cc556dd        ubuntu              "/bin/bash"         3 hours ago         Up 3 hours                              silly_spence
-Para ver todos os contêineres - ativos e inativos, passe ao comando a chave -a:
+<pre>
 
+Para ver todos os contêineres - ativos e inativos, passe ao comando a opção -a:
+
+<pre>
 docker ps -a
-Para ver o último contêiner que você criou, passe ao comando a chave -l:
+</pre>
 
+Para ver o último contêiner que você criou, passe ao comando a opção -l:
+
+<pre>
 docker ps -l
-A paralisação de um contêiner executando ou ativo é tão simples como digitar:
+</pre>
 
+Para parar um contêiner ativo, utilize o comando stop:
+
+<pre>
 docker stop id-do-contêiner
+</pre>
