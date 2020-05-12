@@ -192,9 +192,9 @@ docker run -it ubuntu
 
 Seu prompt de comando deve mudar para refletir o fato de que você está agora trabalhando dentro do contêiner e deve assumir essa forma:
 
-</pre>
-root@900c4ceef905:/#
 <pre>
+root@900c4ceef905:/#
+</pre>
 
 Importante: Observe o id do contêiner no prompt de comando. Nesse exemplo, ele é 900c4ceef905.
 
