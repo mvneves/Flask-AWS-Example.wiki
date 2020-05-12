@@ -17,10 +17,10 @@ Apagando instalações antigas:
 
 Instalando o Docker:
 
-`
+<pre>
 sudo apt-get update
 sudo apt-get install docker.io
-`
+</pre>
 
 ## Passo 2 - Executando o Comando Docker sem Sudo
 
