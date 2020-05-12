@@ -194,7 +194,7 @@ Seu prompt de comando deve mudar para refletir o fato de que você está agora t
 
 </pre>
 root@900c4ceef905:/#
-</pre>
+<pre>
 
 Importante: Observe o id do contêiner no prompt de comando. Nesse exemplo, ele é 900c4ceef905.
 
@@ -231,7 +231,7 @@ docker commit -m "O que você fez na imagem" -a "Nome do Autor" id-do-contêiner
 Por exemplo:
 
 <pre>
-docker commit -m "instalado python" -a "Marcelo Neves" 900c4ceef905 ubuntu-python
+docker commit -m "Instala python" -a "Marcelo Neves" 900c4ceef905 ubuntu-python
 </pre>
 
 Nota: Quando você faz commit de uma imagem, a nova imagem é salva localmente, isto é, no seu computador. Posteriormente nesse roteiro, você irá aprender como carregar uma imagem para um repositprio remoto como o Docker Hub, de forma que ela possa ser acessada e utilizada por você e por outras pessoas.
