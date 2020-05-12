@@ -50,7 +50,7 @@ Com o docker instalado e funcionando, agora é hora de começar a familiarizar-s
 docker
 </pre>
 
-A partir do Docker 1.11.1, a lista completa de subcomandos disponíveis inclui:
+A lista completa de subcomandos disponíveis inclui:
 
 <pre>
 Usage:	docker [OPTIONS] COMMAND
