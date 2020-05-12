@@ -13,7 +13,9 @@ Criar uma máquina virtual na AWS usando uma imagem de Ubuntu server 18.04 LTS. 
 
 Apagando instalações antigas:
 
-`sudo apt-get remove docker docker-engine docker.io`
+<pre>
+sudo apt-get remove docker docker-engine docker.io
+</pre>
 
 Instalando o Docker:
 
