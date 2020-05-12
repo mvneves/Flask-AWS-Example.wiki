@@ -285,3 +285,15 @@ Para parar um contêiner ativo, utilize o comando stop:
 <pre>
 docker stop id-do-contêiner
 </pre>
+
+Para iniciar novamente um contêiner inativo, utilize o comando start:
+
+<pre>
+docker start id-do-contêiner
+</pre>
+
+Para acessar o terminal de um contêiner, utilize o seguinte comando:
+
+<pre>
+docker exec -it id-do-contêiner bash
+</pre>
