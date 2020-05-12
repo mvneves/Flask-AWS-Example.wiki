@@ -266,7 +266,7 @@ Você verá uma saída semelhante à seguinte:
 <pre>
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 f7c79cc556dd        ubuntu              "/bin/bash"         3 hours ago         Up 3 hours                              silly_spence
-<pre>
+</pre>
 
 Para ver todos os contêineres - ativos e inativos, passe ao comando a opção -a:
 
