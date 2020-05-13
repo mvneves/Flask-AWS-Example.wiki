@@ -226,7 +226,7 @@ exit
 
 Depois, commite as alterações para uma nova instância de imagem Docker utilizando o seguinte comando. O ID do contêiner é o que você anotou anteriormente no roteiro quando você iniciou a sessão interativa de docker.
 
-docker commit -m "O que você fez na imagem" -a "Nome do Autor" id-do-contêiner nome_da_nova_imagem
+docker commit -m "O que você fez na imagem" -a "Nome do Autor" id-do-contêiner nome-da-nova-imagem
 
 Por exemplo:
 
@@ -251,7 +251,8 @@ ubuntu              latest              1d622ef86b13        2 weeks ago         
 hello-world         latest              bf756fb1ae65        4 months ago        13.3kB
 </pre>
 
-No exemplo acima, ubuntu-python é a nova imagem, que foi derivada da imagem ubuntu existente no Docker Hub. A diferença no tamanho reflete as alterações que foram realizadas. E nesse exemplo, a alteração foi que o python foi instalado. Assim, da próxima vez que você precisar executar um contêiner utilizando Ubuntu com python pré-instalado, você pode simplesmente utilizar a nova imagem. 
+No exemplo acima, ubuntu-python é a nova imagem, que foi derivada da imagem ubuntu existente no Docker Hub. A diferença no tamanho reflete as alterações que foram realizadas. E nesse exemplo, a alteração foi que o python foi instalado. Assim, da próxima vez que você precisar executar um contêiner utilizando Ubuntu com python pré-instalado, você pode simplesmente utilizar a nova imagem. Imagens podem também ser construídas a partir do que é chamado Dockerfile, que será abordado no passo 9.
+
 
 ## Passo 7 - Listando e gerenciando contêineres Docker
 
