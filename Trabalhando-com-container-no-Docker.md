@@ -361,20 +361,23 @@ echo "<h1>Marcelo Neves</h1>" > index.html
 Criar um arquivo chamado `Dockerfile` com as regras para criação do container:
 
 <pre>
+# Especifica a imagem de origem
 FROM ubuntu
 
+# Instala os pacotes
 RUN apt-get update
 RUN DEBIAN_FRONTEND="noninteractive" apt-get -y install tzdata 
 RUN apt-get install -y \
     apache2 \
  && rm -rf /var/lib/apt/lists/*
 
+# Copia o arquivo HTML
 COPY ./index.html /var/www/html/
  
-# Expose Apache
+# Expõe o Apache
 EXPOSE 80
  
-# Launch Apache
+# Executa o Apache
 CMD ["/usr/sbin/apache2ctl", "-DFOREGROUND"]
 </pre>
 
