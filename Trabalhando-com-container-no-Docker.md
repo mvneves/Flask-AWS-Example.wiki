@@ -387,9 +387,9 @@ Executar o container:
 docker run -t -d -p 80:80 webserver
 </pre>
 
-Para testar, acesso o endereço IP público da máquina virtual através do browser:
+Para testar, acesso o endereço IP público da máquina virtual através do browser, caso esteja utilizando o ambiente AWS. Se estiver executando o container localmente, acesar diretamente o endereço localhost:
 
-* http://ip-da-maquina
+* http://localhost
 
 ## Referências
 
