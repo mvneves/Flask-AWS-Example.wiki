@@ -345,6 +345,52 @@ Após carregar uma imagem para um registro, ela deve ser listada no painel de su
 
 * https://hub.docker.com/r/mvneves
 
+Passo 9 - Criando um container usando Dockerfile
+
+
+
+Criar um arquivo HTML simples contendo o seu nome, por exemplo:
+
+<pre>
+echo "<h1>Marcelo Neves</h1>" > index.html
+</pre>
+
+Criar um arquivo chamado `Dockerfile` com as regras para criação do container:
+
+<pre>
+FROM ubuntu
+
+RUN apt-get update
+RUN DEBIAN_FRONTEND="noninteractive" apt-get -y install tzdata 
+RUN apt-get install -y \
+    apache2 \
+ && rm -rf /var/lib/apt/lists/*
+
+COPY ./index.html /var/www/html/
+ 
+# Expose Apache
+EXPOSE 80
+ 
+# Launch Apache
+CMD ["/usr/sbin/apache2ctl", "-DFOREGROUND"]
+</pre>
+
+Criar uma imagem:
+
+<pre>
+docker build -t webserver .
+</pre>
+
+Executar o container:
+
+<pre>
+docker run -t -d -p 80:80 webserver
+</pre>
+
+Para testar, acesso o endereço IP público da máquina virtual através do browser:
+
+* http://ip-da-maquina
+
 ## Referências
 
 * https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-16-04-pt
