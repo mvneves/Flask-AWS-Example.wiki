@@ -351,9 +351,9 @@ Passo 9 - Criando um container usando Dockerfile
 
 Criar um arquivo HTML simples contendo o seu nome, por exemplo:
 
-<pre>
+`
 echo "<h1>Marcelo Neves</h1>" > index.html
-</pre>
+`
 
 Criar um arquivo chamado `Dockerfile` com as regras para criação do container:
 
