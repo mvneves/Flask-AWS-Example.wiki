@@ -345,9 +345,11 @@ Após carregar uma imagem para um registro, ela deve ser listada no painel de su
 
 * https://hub.docker.com/r/mvneves
 
-Passo 9 - Criando um container usando Dockerfile
+## Passo 9 - Criando um container usando Dockerfile
 
+Por fim, essa seção demonstra como criar uma imagem docker a partir de um arquivo Dockerfile. Esse tipo de arquivo descreve como a imagem será criada e quais comandos serão executados no container.
 
+O exemplo a seguir criar um container para hospedar um servidor Web estático.
 
 Criar um arquivo HTML simples contendo o seu nome, por exemplo:
 
