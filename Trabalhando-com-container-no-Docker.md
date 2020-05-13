@@ -393,10 +393,11 @@ Executar o container:
 docker run -t -d -p 80:80 webserver
 </pre>
 
-Para testar, acesso o endereço IP público da máquina virtual através do browser, caso esteja utilizando o ambiente AWS. Se estiver executando o container localmente, acesar diretamente o endereço localhost:
+Para testar, acesse o endereço IP público da máquina virtual através do seu browser, caso esteja utilizando o ambiente AWS. Se estiver executando o container localmente, acesar diretamente o endereço localhost:
 
 * http://localhost
 
 ## Referências
 
-* https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-16-04-pt
+* Como Instalar e Usar o Docker no Ubuntu 16.04: https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-16-04-pt
+
