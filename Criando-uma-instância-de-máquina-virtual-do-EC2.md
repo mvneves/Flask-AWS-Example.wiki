@@ -8,7 +8,7 @@
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
 8. Testar o acesso a instância criada através via SSH.
 
-## Parte 2: Iniciar um servidor usando Flask
+## Parte 2: Iniciar um servidor usando Flask na instância
 
 1. Instalar Virtual Environment:
 
@@ -59,3 +59,8 @@ http://ip-publico-vm:8080
 
 Obs: O IP publico da VM pode ser obitido na interface Web do serviço EC2.
 
+8. Para encerrar a execução, pressione Control+C e depois digite o comando:
+
+```
+deactivate
+```
