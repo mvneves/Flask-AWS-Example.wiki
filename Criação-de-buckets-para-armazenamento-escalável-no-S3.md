@@ -4,7 +4,7 @@
 1. Entrar na console do AWS;
 2. Entrar na opção S3 na lista de serviços;
 3. Criar um novo bucket no S3 com o seu nome;
-4. Faça o upload de um arquivo nesse backup (sugestão: utilize um arquivo de imagem qualquer);
+4. Faça o upload de um arquivo nesse bucket (sugestão: utilize um arquivo de imagem qualquer);
 5. Configure esse arquivo para ser acessível publicamente;
 6. Obtenha a URL do arquivo e abra através do browser em uma nova aba.
 
