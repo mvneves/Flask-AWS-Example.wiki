@@ -15,6 +15,8 @@ e escolher o "role" existente chamado robomaker_students
 
 8. Ir na seção trigger em configurar o lançamento da função a cada evento de criação de objeto no S3 (Object Created) no bucket criado no passo 1 (usar o bucket sem o sufixo -resized).
 
-9. Testar: fazer upload de uma imagem para o primeiro bucket, logo após verificar o conteúdo do bucket com sufixo resized. Você também pode realizar este teste usando o servidor de upload executado nos passos anteriores.
+9. Testar: fazer upload de uma imagem para o primeiro bucket, logo após verificar o conteúdo do bucket com sufixo -resized. Você também pode realizar este teste usando o servidor de upload executado nos passos anteriores. O comportamento esperado é que uma arquivo de tamanho menor (thumbnail) tenha sido criado no bucket com sufixo -resized.
 
-Obs: o arquivo CreateThumbnail.zip foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example-deployment-pkg.html#with-s3-example-deployment-pkg-python) da Amazon. Se alguém se interessar em reproduzir, basta seguir os passos da secão Python.
+Caso o tumbnail não tenha sido criado, consultar os logs gerados pela função lambda junto ao serviço [CloudWatch](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logsV2:log-groups).
+
+Obs: o arquivo lambda_function.zip foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example-deployment-pkg.html#with-s3-example-deployment-pkg-python) da Amazon. Se alguém se interessar em reproduzir, basta seguir os passos da secão Python.
