@@ -12,7 +12,7 @@
    - Runtime: Python 3.6
    - Handler: CreateThumbnail.handler
 
-7. Fazer upload do arquivo [CreateThumbnail.zip](https://drive.google.com/uc?id=1Gtzzy55ass4NXQq1E7Ezjwvi6kDIjLHA&export=download)
+7. Fazer upload do arquivo [lambda_function.zip](https://drive.google.com/uc?id=1dK9Al1XuyhF8dkCl5gqjSFY2vtsAhaa5&export=download)
 
 8. Ir na aba trigger em configurar o lançamento da função a cada evento de criação de objeto no S3 (Object Created) no bucket criado no passo 1
 
