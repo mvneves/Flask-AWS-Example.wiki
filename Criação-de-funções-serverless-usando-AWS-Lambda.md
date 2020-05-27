@@ -5,7 +5,7 @@
 2. Entrar no serviço Lambda pela console AWS
 3. Criar uma função lambda usando a opção "Author from scratch"
 4. Definir um nome para função
-5. Escolher o "role" existente chamado roleLambdaFunction
+5. Escolher o "role" existente chamado robomaker_students
 6. Usar as seguintes opções:
 
    - Code entry type: upload .zip file
