@@ -16,6 +16,6 @@
 
 8. Ir na aba trigger em configurar o lançamento da função a cada evento de criação de objeto no S3 (Object Created) no bucket criado no passo 1
 
-9. Testar: fazer upload de uma imagem para o primeiro bucket, logo após verificar o conteúdo do bucket com sufixo resized
+9. Testar: fazer upload de uma imagem para o primeiro bucket, logo após verificar o conteúdo do bucket com sufixo resized. Você também pode realizar este teste usando o servidor de upload executado nos passos anteriores.
 
 Obs: o arquivo CreateThumbnail.zip foi criado seguindo o tutorial da Amazon seção Python. Se alguém se interessar em reproduzir, basta seguir os passos da secão Python.
