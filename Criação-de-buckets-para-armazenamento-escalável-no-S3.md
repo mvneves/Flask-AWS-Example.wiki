@@ -25,9 +25,9 @@ export FLASK_APP=app.py
 flask run --host=0.0.0.0 --port 8080
 ```
 
-5. Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1;
+4. Editar os fontes para enviar arquivos para o bucket do S3 criado na parte 1;
 Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS. Para usuário AWS Educate, essas credenciais podem ser obtidas no botão Account Details. 
-4. Testar o acesso ao serviço via browser do computador local.
+5. Testar o acesso ao serviço via browser do computador local.
 
 http://ip-publico-vm:8080
 
