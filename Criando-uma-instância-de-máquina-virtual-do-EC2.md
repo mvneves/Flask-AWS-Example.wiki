@@ -4,7 +4,7 @@
 1. Acessar a [console do AWS](https://console.aws.amazon.com);
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
-4. Escolher o sistema operacional Ubuntu Server 16.04 e tipo t2.micro (Free-tier eligible);
+4. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
 8. Testar o acesso a instância criada através via SSH.
 
