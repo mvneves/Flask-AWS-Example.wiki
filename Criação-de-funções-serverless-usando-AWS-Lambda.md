@@ -18,4 +18,4 @@
 
 9. Testar: fazer upload de uma imagem para o primeiro bucket, logo após verificar o conteúdo do bucket com sufixo resized. Você também pode realizar este teste usando o servidor de upload executado nos passos anteriores.
 
-Obs: o arquivo CreateThumbnail.zip foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example-deployment-pkg.html#with-s3-example-deployment-pkg-python) da Amazon na seção Python. Se alguém se interessar em reproduzir, basta seguir os passos da secão Python.
+Obs: o arquivo CreateThumbnail.zip foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example-deployment-pkg.html#with-s3-example-deployment-pkg-python) da Amazon. Se alguém se interessar em reproduzir, basta seguir os passos da secão Python.
