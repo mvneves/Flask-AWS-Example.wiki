@@ -11,9 +11,7 @@ e escolher o "role" existente chamado robomaker_students
    - Runtime: Python 3.6
    - Handler: lambda_function.lambda_handler
 
-7. Fazer upload do arquivo [lambda_function.zip](https://drive.google.com/uc?id=1dK9Al1XuyhF8dkCl5gqjSFY2vtsAhaa5&export=download)
-
-Obs: esse arquivo foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example-deployment-pkg.html#with-s3-example-deployment-pkg-python) da Amazon. Se alguém se interessar em reproduzir, basta seguir os passos da secão Python até o final.
+7. Fazer upload do arquivo [lambda_function.zip](https://drive.google.com/uc?id=1dK9Al1XuyhF8dkCl5gqjSFY2vtsAhaa5&export=download). (Obs: esse arquivo foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example-deployment-pkg.html#with-s3-example-deployment-pkg-python) da Amazon. Se alguém se interessar em aprender como gerar esse arquivo, basta reproduzir os passos da secão Python até o final.
 
 8. Ir na seção trigger em configurar o lançamento da função a cada evento de criação de objeto no S3 (Object Created) no bucket criado no passo 1 (usar o bucket sem o sufixo -resized).
 
