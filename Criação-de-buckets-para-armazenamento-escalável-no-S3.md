@@ -19,7 +19,7 @@ source venv/bin/activate
 3. Clonar repositório e executar o servidor
 ```
 git clone https://github.com/mvneves/Flask-AWS-Example.git
-cd Flask-S3-Uploader
+cd Flask-AWS-Example
 pip install -r requirements.txt
 export FLASK_APP=app.py
 flask run --host=0.0.0.0 --port 8080
