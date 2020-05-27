@@ -11,20 +11,16 @@
 ## Parte 4: Utilizar o serviço S3 via Python
 
 1. Conectar via SSH na instância do EC2 criada anteriormente.
-2. Entrar no Virtualenv criado anteriormente
-3. Instalar as dependências e executar o serviço:
- 
+2. Entrar no Virtualenv criado anteriormente 
 ```
 source venv/bin/activate
-pip install flask_wtf
-pip install boto
 ```
 
-4. Clonar repositório e executar o servidor
-
+3. Clonar repositório e executar o servidor
 ```
-git clone https://github.com/doobeh/Flask-S3-Uploader.git
+git clone https://github.com/mvneves/Flask-AWS-Example.git
 cd Flask-S3-Uploader
+pip install -r requirements.txt
 export FLASK_APP=app.py
 flask run --host=0.0.0.0 --port 8080
 ```
