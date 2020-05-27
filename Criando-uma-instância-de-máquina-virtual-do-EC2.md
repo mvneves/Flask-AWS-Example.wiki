@@ -51,11 +51,11 @@ export FLASK_APP=hello.py
 flask run --host=0.0.0.0 --port 8080
 ```
 
-6. Liberar a porta 8080 no Security Group (firewall) da máquina virtual.
+6. Liberar a porta TCP 8080 no Security Group (firewall) da máquina virtual.
 
 7. Testar o acesso ao serviço via browser do computador local.
 
-http://ip-publico-vm:8080
+http://[ip-publico-vm]:8080
 
 Obs: O IP publico da VM pode ser obitido na interface Web do serviço EC2.
 
