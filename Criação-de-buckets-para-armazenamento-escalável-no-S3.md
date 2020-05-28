@@ -30,4 +30,4 @@ sudo cp etc/rc.local /etc/
 
 http://[ip-publico-vm]:8080
 
-6. Reinicie a VM e teste novamente para validar que o serviço está subindo automaticamente.
+6. Reiniciar a VM e testar novamente para validar que o serviço está subindo automaticamente.
