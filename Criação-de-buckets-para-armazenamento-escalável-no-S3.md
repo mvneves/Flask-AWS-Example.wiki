@@ -26,6 +26,8 @@ sudo cp etc/rc.local /etc/
 ```
 
 4. Editar os fontes (ver arquivo config.py) para enviar arquivos para o bucket do S3 criado na parte 1; Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS. Para usuário AWS Educate, essas credenciais podem ser obtidas no botão Account Details.
-5. Testar o acesso ao serviço via browser do computador local.
+5. Testar o acesso ao serviço via browser do computador local:
 
 http://[ip-publico-vm]:8080
+
+6. Reinicie a VM e teste novamente para validar que o serviço está subindo automaticamente.
