@@ -20,12 +20,21 @@ http://[ip-publico-vm]:8080
     4. Na próxima tela, selecionar todas as instâncias da lista e clicar no botão "Include as pending bellow"
     5. Por fim, cliar em "Create target group"
 
-2. Criar um balanceador de cargas do tipo "Application Load Balancer" e adicionar o target group criado no passo anterior.
+2. Criar um balanceador de cargas (através do menu LOAD BALANCING > Load Balancers) e adicionar o target group criado no passo anterior:
+    1. Escolher o tipo Application Load Balancer
+    2. Definir um nome qualquer para o balanceador de cargas
+    3. Configurar um Listener para o procolo HTTP e porta 8080
+    4. Selecionar todas as zonas de disponibilidade e clicar em Next e Next novamente
+    5. Selecionar o mesmo security group usado na criação das VMs e clicar em Next
+    6. Selecionar o target group criado anteriormente e configurar a porta como 8080
 3. Testar o balanceador de cargas pelo browser usando nome (DNS name) do balanceador recém criado (ex: meuLoadbalancer-1745797999.us-east-1.elb.amazonaws.com); Obs: o balanceador pode demorar alguns minutos para ser provisionado.
+
+http://[dns-name-elb]:8080
 
 ## Parte 8: Configurar a resolução de nomes no Route 53
 
 Obs: essa etapa não é possível no ambiente do AWS Educate, pois o serviço Route 53 não é disponibilizado.
 
-1. Adicionar o endereço (DNS name) do balanceador de cargas criado como um registro no serviço Route 53
-2. Testar acessando o nome via browser da máquina local
+1. Acessar o serviço Route 53 (necessário ter um dominio registrado)
+2. Adicionar o endereço (DNS name) do balanceador de cargas criado em um novo registro DNS
+3. Testar acessando o nome via browser da máquina local
