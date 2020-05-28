@@ -14,6 +14,12 @@ http://[ip-publico-vm]:8080
 ## Passo 7: Configurar um balanceador de cargas para usar as múltiplas VMs
 
 1. Criar "Target Group" (através do menu LOAD BALANCING > Target Groups) e adicionar as duas instâncias criadas;
+    1. Escolher o "target type" do tipo Instances
+    2. Definir um no qualquer
+    3. Configurar o procolo HTTP com porta 8080 e cliar em Next
+    4. Na próxima tela, selecionar todas as instâncias da lista e clicar no botão "Include as pending bellow"
+    5. Por fim, cliar em "Create target group"
+
 2. Criar um balanceador de cargas do tipo "Application Load Balancer" e adicionar o target group criado no passo anterior.
 3. Adicionar o endereço do balanceador de cargas criado no Route 53
 4. Testar acessando o nome via browser da máquina local
