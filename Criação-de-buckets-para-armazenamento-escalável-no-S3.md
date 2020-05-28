@@ -21,15 +21,11 @@ source venv/bin/activate
 git clone https://github.com/mvneves/Flask-AWS-Example.git
 cd Flask-AWS-Example
 pip install -r requirements.txt
-export FLASK_APP=app.py
-flask run --host=0.0.0.0 --port 8080
+sudo cp etc/rc.local /etc/
+./run.sh
 ```
 
 4. Editar os fontes (ver arquivo config.py) para enviar arquivos para o bucket do S3 criado na parte 1; Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS. Para usuário AWS Educate, essas credenciais podem ser obtidas no botão Account Details.
 5. Testar o acesso ao serviço via browser do computador local.
 
 http://[ip-publico-vm]:8080
-
-
-
-
