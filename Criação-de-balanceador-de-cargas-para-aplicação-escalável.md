@@ -21,5 +21,7 @@ http://[ip-publico-vm]:8080
     5. Por fim, cliar em "Create target group"
 
 2. Criar um balanceador de cargas do tipo "Application Load Balancer" e adicionar o target group criado no passo anterior.
+3. Testar o balanceador de cargas pelo browser usando nome (DNS name) do balanceador recém criado (ex: meuLoadbalancer-1745797999.us-east-1.elb.amazonaws.com); Obs: o balanceador pode demorar alguns minutos para ser provisionado.
+
 3. Adicionar o endereço do balanceador de cargas criado no Route 53
 4. Testar acessando o nome via browser da máquina local
