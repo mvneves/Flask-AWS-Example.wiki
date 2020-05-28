@@ -4,19 +4,19 @@
 1. Entrar na console do AWS;
 2. Entrar na opção S3 na lista de serviços;
 3. Criar um novo bucket no S3 com o seu nome;
-4. Faça o upload de um arquivo nesse bucket (sugestão: utilize um arquivo de imagem qualquer);
-5. Configure esse arquivo para ser acessível publicamente;
-6. Obtenha a URL do arquivo e abra através do browser em uma nova aba.
+4. Fazer o upload de um arquivo nesse bucket (sugestão: utilize um arquivo de imagem qualquer);
+5. Configurar esse arquivo para ser acessível publicamente;
+6. Obter a URL do arquivo e abrir através do browser em uma nova aba para validar o acesso publico.
 
 ## Parte 4: Utilizar o serviço S3 via Python
 
-1. Conectar via SSH na instância do EC2 criada anteriormente.
-2. Entrar no Virtualenv criado anteriormente 
+1. Conectar via SSH na instância do EC2 criada anteriormente;
+2. Entrar no Virtualenv criado anteriormente:
 ```
 source venv/bin/activate
 ```
 
-3. Clonar repositório e executar o servidor
+3. Clonar repositório e executar o servidor:
 ```
 git clone https://github.com/mvneves/Flask-AWS-Example.git
 cd Flask-AWS-Example
@@ -25,7 +25,7 @@ sudo cp etc/rc.local /etc/
 ./run.sh
 ```
 
-4. Editar os fontes (ver arquivo config.py) para enviar arquivos para o bucket do S3 criado na parte 1; Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS. Para usuário AWS Educate, essas credenciais podem ser obtidas no botão Account Details.
+4. Editar os fontes (ver arquivo config.py) para enviar arquivos para o bucket do S3 criado na parte 1; Observação: nesse ponto será necessário obter credenciais de acesso para a API do AWS. Para usuário AWS Educate, essas credenciais podem ser obtidas no botão Account Details;
 5. Testar o acesso ao serviço via browser do computador local:
 
 http://[ip-publico-vm]:8080
