@@ -7,6 +7,9 @@
     2. Selecionar a imagem criada e clicar no botão Launch
     3. Escolher a instância do tipo t2.micro (Free tier eligible) e clicar no botão Next
     4. Selecionar uma Subnet em uma zona de disponibilidade diferente (ex: us-east-1a, us-east-1b, etc.) para cada VM criada
+3. Testar o acesso ao serviço em cada VM criada via browser do computador local.
+
+http://[ip-publico-vm]:8080
 
 ## Passo 7: Configurar um balanceador de cargas para usar as múltiplas VMs
 
