@@ -27,9 +27,11 @@ http://[ip-publico-vm]:8080
     4. Selecionar todas as zonas de disponibilidade e clicar em Next e Next novamente
     5. Selecionar o mesmo security group usado na criação das VMs e clicar em Next
     6. Selecionar o target group criado anteriormente e configurar a porta como 8080
-3. Testar o balanceador de cargas pelo browser usando nome (DNS name) do balanceador recém criado (ex: meuLoadbalancer-1745797999.us-east-1.elb.amazonaws.com); Obs: o balanceador pode demorar alguns minutos para ser provisionado.
+3. Testar o balanceador de cargas pelo browser usando nome (DNS name) do balanceador recém criado (ex: meuLoadbalancer-1745797999.us-east-1.elb.amazonaws.com);
 
 http://[dns-name-elb]:8080
+
+Obs: o balanceador pode demorar alguns minutos para ser provisionado. Verifique se o estado está como active antes de executar o teste.
 
 ## Parte 8: Configurar a resolução de nomes no Route 53
 
