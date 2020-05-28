@@ -1,8 +1,16 @@
 
-## Passo 6:
+## Passo 6: Lançar instâncias de VM a partir de imagens AMIs
 
-1. Criar duas instâncias de máquina virtual (uma em cada zona de disponibilidade)
-2. Criar "Target Group" (através do menu LOAD BALANCING > Target Groups) e adicionar as duas instâncias criadas;
-3. Criar um balanceador de cargas do tipo "Application Load Balancer" e adicionar o target group criado no passo anterior.
-4. Adicionar o endereço do balanceador de cargas criado no Route 53
-5. Testar acessando o nome via browser da máquina local
+1. Criar uma imagem (AMI) da VM configurada na [etapa anterior](https://github.com/mvneves/Flask-AWS-Example/wiki/Cria%C3%A7%C3%A3o-de-buckets-para-armazenamento-escal%C3%A1vel-no-S3#parte-4-utilizar-o-servi%C3%A7o-s3-via-python). Para isso, clique com o botão direito sobre instância no serviço EC2 e escolha a opção Image > Create image.
+2. Lançar duas instâncias de máquina virtual (uma em cada zona de disponibilidade) a partir da imagem criada
+    1. Acessar a opção IMAGES > AMIs no menu lateral do serviço EC2
+    2. Selecionar a imagem criada e clicar no botão Launch
+    3. Escolher a instância do tipo t2.micro (Free tier eligible) e clicar no botão Next
+    4. Selecionar uma Subnet em uma zona de disponibilidade diferente (ex: us-east-1a, us-east-1b, etc.) para cada VM criada
+
+## Passo 7: Configurar um balanceador de cargas para usar as múltiplas VMs
+
+1. Criar "Target Group" (através do menu LOAD BALANCING > Target Groups) e adicionar as duas instâncias criadas;
+2. Criar um balanceador de cargas do tipo "Application Load Balancer" e adicionar o target group criado no passo anterior.
+3. Adicionar o endereço do balanceador de cargas criado no Route 53
+4. Testar acessando o nome via browser da máquina local
