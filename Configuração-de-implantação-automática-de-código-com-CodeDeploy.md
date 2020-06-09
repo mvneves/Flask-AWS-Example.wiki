@@ -5,7 +5,8 @@
 2. Acessar a opção **Polices** no menu e depois criar no botão **Create policy**
 3. Clicar na aba JSON e colar o seguinte conteúdo:
 
-`{
+```
+{
     "Version": "2012-10-17",
     "Statement": [
         {
@@ -17,7 +18,8 @@
             "Resource": "*"
         }
     ]
-}`
+}
+```
 
 
 ## Referências:
