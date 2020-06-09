@@ -1,4 +1,8 @@
 
+## Criar uma instância do EC2
+
+1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
+2. Acessar a opção **Polices** no menu lateral
 
 
 ## Referências:
