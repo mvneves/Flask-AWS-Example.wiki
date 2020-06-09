@@ -2,7 +2,22 @@
 ## Criar uma instância do EC2
 
 1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
-2. Acessar a opção **Polices** no menu lateral
+2. Acessar a opção **Polices** no menu e depois criar no botão **Create policy**
+3. Clicar na aba JSON e colar o seguinte conteúdo:
+
+`{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Action": [
+                "s3:Get*",
+                "s3:List*"
+            ],
+            "Effect": "Allow",
+            "Resource": "*"
+        }
+    ]
+}`
 
 
 ## Referências:
