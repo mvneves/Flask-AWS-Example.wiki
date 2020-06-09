@@ -39,8 +39,9 @@
 2. Iniciar o wizard através do botão "Launch Instance";
 3. Escolher o sistema operacional Ubuntu Server 18.04 LTS e tipo t2.micro (Free-tier eligible);
 4. Atribuir para a VM o IAM role criado anteriormente (CodeDeployDemo-EC2-Instance-Profile);
-5. Baixar chave de acesso (criar uma nova com o seu nome);
-8. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
+5. Atribuir uma **tag** para a VM (ex: usar key codeploy e value yes)
+6. Baixar chave de acesso (criar uma nova com o seu nome);
+7. Conectar via SSH na VM e realizar a instação do agente do CodeDeploy:
 
 <pre>
 sudo apt-get update
@@ -51,7 +52,7 @@ chmod +x ./install
 sudo ./install auto
 </pre>
 
-9. Verificar se o agente está executando:
+8. Verificar se o agente está executando:
 
 <pre>
 sudo service codedeploy-agent status
