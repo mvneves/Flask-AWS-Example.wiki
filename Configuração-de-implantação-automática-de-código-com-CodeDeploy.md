@@ -2,6 +2,7 @@
 ## Criar uma instância do EC2
 
 1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
+
 2. Acessar a opção **Polices** no menu e depois criar no botão **Create policy**
 3. Clicar na aba JSON e colar o seguinte conteúdo:
 
@@ -20,7 +21,8 @@
     ]
 }
 ```
-
+4. Depois, clicar em **Review policy**
+5. Escolher o nome **CodeDeployDemo-EC2-Permissions** e clicar em **Create policy**  
 
 ## Referências:
 
