@@ -2,7 +2,7 @@
 ## Criar uma instância do EC2
 
 
-### Criar um IAM profile para a VM
+### Criar um IAM profile para permitir que a VM possa acessar o S3
 
 1. Acessar a console do serviço IAM em https://console.aws.amazon.com/iam
 2. Criar uma ova política de acesso:
