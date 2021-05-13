@@ -8,7 +8,7 @@
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
 8. Testar o acesso a instância criada através via SSH.
 
-## Parte 2: Iniciar um servidor usando Flask na instância
+## Parte 2: Iniciar um servidor usando Flask na instância (Opcional)
 
 1. Instalar Virtual Environment:
 
