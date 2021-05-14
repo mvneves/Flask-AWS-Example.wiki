@@ -31,6 +31,8 @@ flask run --host=0.0.0.0 --port 8080
 
 http://[ip-publico-vm]:8080
 
+Obs: necessário liberar a porta TCP 8080 no Security Group (firewall) da máquina virtual.
+
 6. Adicionar o servidor na inicialização do sistema:
 ```
 sudo cp etc/rc.local /etc/
