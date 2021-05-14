@@ -21,8 +21,8 @@ source venv/bin/activate
 git clone https://github.com/mvneves/Flask-AWS-Example.git
 cd Flask-AWS-Example
 pip install -r requirements.txt
-sudo cp etc/rc.local /etc/
-./run.sh
+export FLASK_APP=app.py
+flask run --host=0.0.0.0 --port 8080
 ```
 
 4. Editar os fontes (ver arquivo config.py) para enviar arquivos para o bucket do S3 criado na etapa anterior (Parte 3); 
@@ -31,4 +31,10 @@ sudo cp etc/rc.local /etc/
 
 http://[ip-publico-vm]:8080
 
-6. Reiniciar a VM e testar novamente para validar que o serviço está subindo automaticamente.
+6. Adicionar o servidor na inicialização do sistema:
+```
+sudo cp etc/rc.local /etc/
+./run.sh
+```
+
+7. Reiniciar a VM e testar novamente para validar que o serviço está subindo automaticamente.
