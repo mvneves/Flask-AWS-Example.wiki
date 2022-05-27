@@ -18,15 +18,7 @@ sudo apt-get update
 sudo apt-get install virtualenv python3 python3-pip
 ````
 
-2. Configurar o locale:
-```
-sudo locale-gen pt_BR.UTF-8
-export LC_ALL="en_US.UTF-8"
-export LC_CTYPE="en_US.UTF-8"
-sudo dpkg-reconfigure locales
-```
-
-3. Criar um novo environment e instalar dependências:
+2. Criar um novo environment e instalar dependências:
 ```
 mkdir venv
 virtualenv -ppython3 venv
@@ -34,7 +26,7 @@ source venv/bin/activate
 pip install Flask
 ```
 
-4. Criar um arquivo hello.py com o seguinte conteúdo
+3. Criar um arquivo hello.py com o seguinte conteúdo
 
 ```
 from flask import Flask
@@ -45,22 +37,22 @@ def hello_world():
     return 'Hello, World!'
 ```
 
-5. Executar o servidor criado:
+4. Executar o servidor criado:
 
 ```
 export FLASK_APP=hello.py
 flask run --host=0.0.0.0 --port 8080
 ```
 
-6. Liberar a porta TCP 8080 no Security Group (firewall) da máquina virtual.
+5. Liberar a porta TCP 8080 no Security Group (firewall) da máquina virtual.
 
-7. Testar o acesso ao serviço via browser do computador local.
+6. Testar o acesso ao serviço via browser do computador local.
 
 http://[ip-publico-vm]:8080
 
 Obs: O IP publico da VM pode ser obitido na interface Web do serviço EC2.
 
-8. Para encerrar a execução, pressione Control+C e depois digite o comando:
+7. Para encerrar a execução, pressione Control+C e depois digite o comando:
 
 ```
 deactivate
