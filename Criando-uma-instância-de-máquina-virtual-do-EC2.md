@@ -29,7 +29,7 @@ sudo dpkg-reconfigure locales
 3. Criar um novo environment e instalar dependências:
 ```
 mkdir venv
-virtualenv venv
+virtualenv -ppython3 venv
 source venv/bin/activate
 pip install Flask
 ```
