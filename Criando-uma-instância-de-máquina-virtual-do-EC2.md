@@ -9,6 +9,11 @@
 5. Baixar chave de acesso (criar uma nova com o seu nome) e conectar via SSH na instância criada; Voltar até a lista de instâncias e localizar a instância recém criada (dica: colocar um nome para instância); Clicar no botão "Connect" para ler as instruções para conectar-se via SSH;
 8. Testar o acesso a instância criada através via SSH.
 
+Exemplo:
+```
+ssh -i chave.pem ubuntu@ip-publico-vm
+```
+
 ## Parte 2: Iniciar um servidor usando Flask na instância (Opcional)
 
 1. Instalar Virtual Environment:
@@ -16,7 +21,7 @@
 ```
 sudo apt-get update
 sudo apt-get install virtualenv python3 python3-pip
-````
+```
 
 2. Criar um novo environment e instalar dependências:
 ```
