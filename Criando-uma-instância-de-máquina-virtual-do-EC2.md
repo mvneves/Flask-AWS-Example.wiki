@@ -1,6 +1,8 @@
 
 ## Parte 1: Criar uma nova instância
 
+**ATENÇÃO:** antes de acessar a console, é necessário iniciar o lab no [AWS Academy](https://www.awsacademy.com/SiteLogin).
+
 1. Acessar a [console do AWS](https://console.aws.amazon.com);
 2. Escolher a região us-east-1 (N. Virginia);
 3. Entrar na opção EC2 na lista de serviços e iniciar o wizard através do botão "Launch Instance";
