@@ -17,6 +17,6 @@ e escolher o "role" existente chamado robomaker_students
 
 9. Testar: fazer upload de uma imagem para o primeiro bucket, logo após verificar o conteúdo do bucket com sufixo -resized. Você também pode realizar este teste usando o servidor de upload executado nos passos anteriores. O comportamento esperado é que uma arquivo de tamanho menor (thumbnail) tenha sido criado no bucket com sufixo -resized.
 
-Caso o tumbnail não tenha sido criado, consultar os logs gerados pela função lambda junto ao serviço [CloudWatch](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logsV2:log-groups) para identificar o problema.
+Caso o thumbnail não tenha sido criado, consultar os logs gerados pela função lambda junto ao serviço [CloudWatch](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logsV2:log-groups) para identificar o problema.
 
 
