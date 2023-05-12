@@ -4,6 +4,8 @@
 1. Entrar na console do AWS;
 2. Entrar na opção S3 na lista de serviços;
 3. Criar um novo bucket no S3 com o seu nome;
+   * Habilitar ACLs (marcar a opção ACLs enabled)
+   * Desabilitar o bloqueio público (desmarcar a opção Block all public access)  
 4. Fazer o upload de um arquivo nesse bucket (sugestão: utilize um arquivo de imagem qualquer);
 5. Configurar esse arquivo para ser acessível publicamente;
 6. Obter a URL do arquivo e abrir através do browser em uma nova aba para validar o acesso publico.
