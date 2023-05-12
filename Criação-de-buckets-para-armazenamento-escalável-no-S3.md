@@ -8,6 +8,7 @@
    * Desabilitar o bloqueio público (desmarcar a opção Block all public access)  
 4. Fazer o upload de um arquivo nesse bucket (sugestão: utilize um arquivo de imagem qualquer);
 5. Configurar esse arquivo para ser acessível publicamente;
+   * Selecionar o objeto e usar o opção "Make public using ACL"
 6. Obter a URL do arquivo e abrir através do browser em uma nova aba para validar o acesso publico.
 
 ## Parte 4: Utilizar o serviço S3 via Python
