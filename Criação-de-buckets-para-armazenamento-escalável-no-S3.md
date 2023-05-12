@@ -8,7 +8,7 @@
    * Desabilitar o bloqueio público (desmarcar a opção Block all public access)  
 4. Fazer o upload de um arquivo nesse bucket (sugestão: utilize um arquivo de imagem qualquer);
 5. Configurar esse arquivo para ser acessível publicamente;
-   * Selecionar o objeto e usar o opção "Make public using ACL"
+   * Selecionar o objeto e clicar na opção Make public using ACL do menu Actions
 6. Obter a URL do arquivo e abrir através do browser em uma nova aba para validar o acesso publico.
 
 ## Parte 4: Utilizar o serviço S3 via Python
@@ -36,10 +36,10 @@ http://[ip-publico-vm]:8080
 
 Obs: necessário liberar a porta TCP 8080 no Security Group (firewall) da máquina virtual.
 
-6. Adicionar o servidor na inicialização do sistema:
+6. Adicionar o servidor na inicialização do sistema (Opcional):
 ```
 sudo cp etc/rc.local /etc/
 ./run.sh
 ```
 
-7. Reiniciar a VM e testar novamente para validar que o serviço está subindo automaticamente.
+7. Reiniciar a VM e testar novamente para validar que o serviço está subindo automaticamente (Opcional).
