@@ -8,7 +8,7 @@ e escolher o "role" existente chamado LabRole
 6. Na próxima página, usar as seguintes opções na seção Function code:
 
    - Code entry type: upload .zip file
-   - Runtime: Python 3.6
+   - Runtime: Python 3.9
    - Handler: lambda_function.lambda_handler
 
 7. Fazer upload do arquivo [lambda_function.zip](https://drive.google.com/uc?id=1dK9Al1XuyhF8dkCl5gqjSFY2vtsAhaa5&export=download). (Obs: esse arquivo foi criado seguindo o [tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-tutorial.html#with-s3-tutorial-create-function-package) da Amazon. Se alguém se interessar em aprender como gerar esse arquivo, basta reproduzir os passos da secão Python até o final).
