@@ -1,5 +1,5 @@
 
-## Parte 6: Lançar instâncias de VM a partir de imagens AMIs
+## Lançar instâncias de VM a partir de imagens AMIs
 
 1. Criar uma imagem (AMI) da VM configurada na [etapa anterior](https://github.com/mvneves/Flask-AWS-Example/wiki/Cria%C3%A7%C3%A3o-de-buckets-para-armazenamento-escal%C3%A1vel-no-S3#parte-4-utilizar-o-servi%C3%A7o-s3-via-python). Para isso, clique com o botão direito sobre instância no serviço EC2 e escolha a opção Image > Create image.
 2. Lançar duas instâncias de máquina virtual (uma em cada zona de disponibilidade) a partir da imagem criada
@@ -11,7 +11,7 @@
 
 http://[ip-publico-vm]:8080
 
-## Parte 7: Configurar um balanceador de cargas para usar as múltiplas VMs
+## Configurar um balanceador de cargas para usar as múltiplas VMs
 
 1. Criar "Target Group" (através do menu LOAD BALANCING > Target Groups) e adicionar as duas instâncias criadas;
     1. Escolher o "target type" do tipo Instances
@@ -33,7 +33,7 @@ http://[dns-name-elb]:8080
 
 Obs: o balanceador pode demorar alguns minutos para ser provisionado. Verifique se o estado está como active antes de executar o teste.
 
-## Parte 8: Configurar a resolução de nomes no Route 53
+## Configurar a resolução de nomes no Route 53
 
 Obs: essa etapa não é possível no ambiente do AWS Educate, pois o serviço Route 53 não é disponibilizado.
 
