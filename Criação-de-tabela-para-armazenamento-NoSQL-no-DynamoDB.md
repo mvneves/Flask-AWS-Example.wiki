@@ -20,9 +20,8 @@ source venv/bin/activate
 
 ```
 rm -rf Flask-AWS-Example
-git clone https://github.com/mvneves/Flask-AWS-Example.git
+git clone https://github.com/mvneves/Flask-AWS-Example.git --branch dynamodb
 cd Flask-AWS-Example
-git checkout dynamodb
 pip install -r requirements.txt
 ```
 
