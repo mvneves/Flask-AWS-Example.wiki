@@ -42,4 +42,4 @@ http://[ip-publico-vm]:8080
 
 Obs: necessário liberar a porta TCP 8080 no Security Group (firewall) da máquina virtual.
 
-6. Entrar novamente na console do serviço DynamoDB e listar o conteúdo da tabela através da opção "[Explore table items](https://us-east-1.console.aws.amazon.com/dynamodbv2/home?region=us-east-1#item-explorer?table=tabela_imagens&maximize=true)".
+6. Entrar novamente na console do serviço DynamoDB e listar o conteúdo da tabela através da opção "Explore table items".
