@@ -16,7 +16,7 @@ Exemplo:
 ssh -i chave.pem ubuntu@ip-publico-vm
 ```
 
-## Parte 2: Iniciar um servidor usando Flask na instância (Opcional)
+## Iniciar um servidor usando Flask na instância (Opcional)
 
 1. Instalar Virtual Environment:
 
