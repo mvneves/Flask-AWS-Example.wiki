@@ -1,5 +1,5 @@
 
-## Parte 3: Criar um bucket no serviço S3
+## Criar um bucket no serviço S3
 
 1. Entrar na console do AWS;
 2. Entrar na opção S3 na lista de serviços;
@@ -11,7 +11,7 @@
    * Selecionar o objeto e clicar na opção Make public using ACL do menu Actions
 6. Obter a URL do arquivo e abrir através do browser em uma nova aba para validar o acesso publico.
 
-## Parte 4: Utilizar o serviço S3 via Python
+## Utilizar o serviço S3 via Python
 
 1. Conectar via SSH na instância do EC2 criada anteriormente;
 2. Entrar no Virtualenv criado anteriormente:
