@@ -8,7 +8,7 @@
    * Definir o "Partition key" com o nome "name" no formato String;
    * Definir o "Sort key" com nome "date" no formato Number.
 
-## Utilizar a API do serviço DynamoDB via Python
+## Utilizar serviço DynamoDB via API Python
 
 1. Conectar via SSH na instância do EC2 criada anteriormente;
 2. Entrar no Virtualenv criado anteriormente:
