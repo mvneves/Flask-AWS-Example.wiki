@@ -1,5 +1,5 @@
 
-## Parte 5: Criar uma função Lambda
+## Criar uma função Lambda
 
 1. Criar dois buckets no S3: um com um nome qualquer e o segundo o o mesmo nome, mas com um sufixo com resized (ex: neves e neves-resized)
 2. Entrar no serviço Lambda pela console AWS
