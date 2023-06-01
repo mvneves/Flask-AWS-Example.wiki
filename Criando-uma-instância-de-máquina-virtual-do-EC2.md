@@ -1,5 +1,5 @@
 
-## Parte 1: Criar uma nova instância
+## Criar uma nova instância
 
 **ATENÇÃO:** antes de acessar a console, é necessário iniciar o lab no [AWS Academy](https://www.awsacademy.com/SiteLogin).
 
